@@ -3,7 +3,7 @@
 MLS matches, and an answer to **"where do I watch ___ today?"** Follow clubs and they come first;
 say what you pay for and every match says how you can watch it. Conference standings with the
 playoff lines, the playoffs and MLS Cup, scores, match stats and MLS's YouTube highlights. Public,
-no accounts: prefs in `localStorage`. Will live at `mls.mikeobrien.io` (server 4006, web dev 5199;
+no accounts: prefs in `localStorage`. Will live at `ygg-mls.mikeobrien.io` (server 4006, web dev 5199;
 see `ygg-platform/ports.md`); not deployed.
 
 ## Commands
