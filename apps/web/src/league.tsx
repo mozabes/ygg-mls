@@ -89,9 +89,6 @@ export const league: UiLeague<Game, Standing, ServiceId> = {
     note: 'Nine clubs a conference; 8th and 9th play a wild-card match for the last place. Round One is best of three (a level match goes straight to penalties), then single matches. (H) is the home club in the next match.',
   },
   about: {
-    why: 'The short version: I wanted one place that answers “when is the match, and where can I watch it?”',
-    rant: 'Less of a rant than the other leagues: every match is on Apple TV. The catch is the FOX games and the Spanish broadcasts, and knowing which is which.',
-    does: 'Follow your clubs, say what you pay for, and every match tells you how you can watch it.',
     sources:
       'Schedules, scores, standings and match stats come from ESPN’s public data; highlights are MLS’s own videos on YouTube. TV listings are whatever the schedule says, run through hand-written rules about who can see what. Nothing here is official.',
   },
