@@ -1,25 +1,42 @@
-/* ygg-mls's look, as ygg-ui tokens. Matchday: Big Shoulders, Manrope and DM Mono, big soft corners, pill buttons, a thin touchline.
-   The layout is ygg-sports' (ui/content.css). */
+/* ygg-mls's ygg-ui theme: matchday. A floodlit pitch at night, chalk-white type and one lime accent
+   like a kit trim; Big Shoulders Display for headlines and scores, Manrope text, DM Mono numbers.
+   Rounded corners. Dark is the default; light is a day match, white lines on cut grass green ink.
+   This file only overrides --ygg-* tokens; every colour on the site comes from here.
+   Loaded after @mozabes/ygg-ui/styles. */
 
 :root {
+  --ys-foot-font: var(--ygg-font-mono);
+  --ygg-link-color: currentColor;
+  --ygg-link-hover-color: var(--ygg-text-accent);
+  --ygg-navbar-border: 2px solid var(--ygg-color-blue-500);
+  --ygg-navbar-link-color: var(--ygg-text-strong);
+  --ygg-navbar-link-hover-color: var(--ygg-text-strong);
+  --ygg-navbar-active-color: var(--ygg-text-accent);
+  --ygg-site-footer-border: 4px solid var(--ygg-text-accent);
+  --ygg-site-footer-padding-block: 20px 0;
+  --ygg-site-footer-fine-color: var(--ygg-text-strong);
+  --ygg-site-footer-fine-size: 13px;
   --ygg-font-sans: 'Manrope', system-ui, sans-serif;
   --ygg-font-mono: 'DM Mono', ui-monospace, monospace;
   --ygg-font-display: 'Big Shoulders Display', 'Arial Narrow', sans-serif;
+
+  --ygg-border-radius-small: 6px;
+  --ygg-border-radius-medium: 10px;
+  --ygg-border-radius-large: 14px;
+  --ygg-input-border-radius-small: 6px;
+  --ygg-input-border-radius-medium: 10px;
+  --ygg-input-border-radius-large: 10px;
+  --ygg-button-border-radius: 10px;
+  --ygg-card-border-radius: 14px;
+  --ygg-card-shadow: none;
+  --ygg-button-font-weight: var(--ygg-font-weight-semibold);
+  --ygg-container-max: 77.5rem;
+
   --ygg-heading-font-weight: 800;
+  --ygg-heading-text-transform: uppercase;
   --ygg-heading-letter-spacing: 0.01em;
-
-  --ygg-border-radius-small: 8px;
-  --ygg-border-radius-medium: 12px;
-  --ygg-border-radius-large: 18px;
-  --ygg-border-radius-pill: 999px;
-  --ygg-input-border-radius-small: 8px;
-  --ygg-input-border-radius-medium: 12px;
-  --ygg-input-border-radius-large: 12px;
-  --ygg-button-border-radius: 999px;
-  --ygg-card-border-radius: 20px;
-
-  --ygg-navbar-border: 2px solid var(--ys-rule);
-  --ygg-site-footer-border: 4px solid var(--ygg-text-accent);
+  --ygg-table-header-text-transform: uppercase;
+  --ygg-table-header-letter-spacing: 0.08em;
 }
 
 /* Floodlit pitch: the default, also when no theme class is set. */
@@ -33,14 +50,14 @@
   --ygg-text-faint: #88a593;
   --ygg-text-accent: #b5e550;
   --ygg-surface-base-color: #0c1a13;
-  --ygg-surface-raised-color: #193023;
-  --ygg-surface-raised-color-hover: #203b2b;
-  --ygg-surface-border-soft-color: #21392b;
-  --ygg-panel-background-color: #12251a;
+  --ygg-surface-raised-color: #13261b;
+  --ygg-surface-raised-color-hover: #193022;
+  --ygg-surface-border-soft-color: #1d3326;
+  --ygg-panel-background-color: #0c1a13;
   --ygg-panel-border-color: #2f4d3a;
   --ygg-card-border-color: #2f4d3a;
   --ygg-input-border-color: #2f4d3a;
-  --ys-rule: #4f7a5e;
+  --ygg-color-blue-500: #4f7a5e;
   --ygg-color-primary-50: color-mix(in oklch, #b5e550 8%, white);
   --ygg-color-primary-100: color-mix(in oklch, #b5e550 16%, white);
   --ygg-color-primary-200: color-mix(in oklch, #b5e550 32%, white);
@@ -61,21 +78,21 @@
 /* Day match: chosen, or the device prefers it while the theme is "match device". */
 :root.ygg-theme-light {
   color-scheme: light;
-  --ygg-body-background-color: #f0f5f1;
+  --ygg-body-background-color: #ffffff;
   --ygg-body-color: #0d2417;
   --ygg-text-strong: #0d2417;
   --ygg-text-muted: #4a6253;
   --ygg-text-faint: #647a6c;
   --ygg-text-accent: #0b7a3e;
-  --ygg-surface-base-color: #f0f5f1;
-  --ygg-surface-raised-color: #e4eee7;
-  --ygg-surface-raised-color-hover: #d8e6dc;
+  --ygg-surface-base-color: #ffffff;
+  --ygg-surface-raised-color: #eef5f0;
+  --ygg-surface-raised-color-hover: #e2eee6;
   --ygg-surface-border-soft-color: #dde9e1;
   --ygg-panel-background-color: #ffffff;
   --ygg-panel-border-color: #b7cdbf;
   --ygg-card-border-color: #b7cdbf;
   --ygg-input-border-color: #b7cdbf;
-  --ys-rule: #7fa58d;
+  --ygg-color-blue-500: #7fa58d;
   --ygg-color-primary-50: color-mix(in oklch, #0b7a3e 8%, white);
   --ygg-color-primary-100: color-mix(in oklch, #0b7a3e 16%, white);
   --ygg-color-primary-200: color-mix(in oklch, #0b7a3e 32%, white);
@@ -95,21 +112,21 @@
 @media (prefers-color-scheme: light) {
   :root:where(:not([class*='ygg-theme-'])) {
   color-scheme: light;
-  --ygg-body-background-color: #f0f5f1;
+  --ygg-body-background-color: #ffffff;
   --ygg-body-color: #0d2417;
   --ygg-text-strong: #0d2417;
   --ygg-text-muted: #4a6253;
   --ygg-text-faint: #647a6c;
   --ygg-text-accent: #0b7a3e;
-  --ygg-surface-base-color: #f0f5f1;
-  --ygg-surface-raised-color: #e4eee7;
-  --ygg-surface-raised-color-hover: #d8e6dc;
+  --ygg-surface-base-color: #ffffff;
+  --ygg-surface-raised-color: #eef5f0;
+  --ygg-surface-raised-color-hover: #e2eee6;
   --ygg-surface-border-soft-color: #dde9e1;
   --ygg-panel-background-color: #ffffff;
   --ygg-panel-border-color: #b7cdbf;
   --ygg-card-border-color: #b7cdbf;
   --ygg-input-border-color: #b7cdbf;
-  --ys-rule: #7fa58d;
+  --ygg-color-blue-500: #7fa58d;
   --ygg-color-primary-50: color-mix(in oklch, #0b7a3e 8%, white);
   --ygg-color-primary-100: color-mix(in oklch, #0b7a3e 16%, white);
   --ygg-color-primary-200: color-mix(in oklch, #0b7a3e 32%, white);
