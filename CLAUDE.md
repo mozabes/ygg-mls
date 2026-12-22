@@ -43,9 +43,8 @@ First run: `cp .env.example .env`, `npm install`, `npm run backfill -- <season s
   wild-card winner sits in 8th's place), single matches after, MLS Cup. Shootout winners come
   from ESPN's `winner` flag (stored as the game's `winner`).
 - **Look:** matchday: floodlit pitch green, chalk-white type, one lime accent; dark by default, light is a day
-  match. Fonts (Barlow Condensed / Barlow / JetBrains Mono), rounded
-  cards, spacing and layout are the NFL's look, shared from ygg-sports (`ui/content.css`); `styles/theme.css`
-  is colours only.
+  match. Matchday: Big Shoulders, Manrope and DM Mono, big soft corners, pill buttons, a thin touchline. The card
+  layout is shared from ygg-sports (`ui/content.css`); `styles/theme.css` holds this league's fonts, corners, rules and colours.
 - Logos: `apps/web/public/logos/<ABBR>.webp` + `-dark.webp`, 192px, from ESPN's soccer logo CDN.
 
 ## Rules

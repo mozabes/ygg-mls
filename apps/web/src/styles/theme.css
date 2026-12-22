@@ -1,4 +1,26 @@
-/* ygg-mls's colours, as ygg-ui tokens. Fonts, shapes and spacing are ygg-sports' (ui/content.css). */
+/* ygg-mls's look, as ygg-ui tokens. Matchday: Big Shoulders, Manrope and DM Mono, big soft corners, pill buttons, a thin touchline.
+   The layout is ygg-sports' (ui/content.css). */
+
+:root {
+  --ygg-font-sans: 'Manrope', system-ui, sans-serif;
+  --ygg-font-mono: 'DM Mono', ui-monospace, monospace;
+  --ygg-font-display: 'Big Shoulders Display', 'Arial Narrow', sans-serif;
+  --ygg-heading-font-weight: 800;
+  --ygg-heading-letter-spacing: 0.01em;
+
+  --ygg-border-radius-small: 8px;
+  --ygg-border-radius-medium: 12px;
+  --ygg-border-radius-large: 18px;
+  --ygg-border-radius-pill: 999px;
+  --ygg-input-border-radius-small: 8px;
+  --ygg-input-border-radius-medium: 12px;
+  --ygg-input-border-radius-large: 12px;
+  --ygg-button-border-radius: 999px;
+  --ygg-card-border-radius: 20px;
+
+  --ygg-navbar-border: 2px solid var(--ys-rule);
+  --ygg-site-footer-border: 4px solid var(--ygg-text-accent);
+}
 
 /* Floodlit pitch: the default, also when no theme class is set. */
 :root,
@@ -18,6 +40,7 @@
   --ygg-panel-border-color: #2f4d3a;
   --ygg-card-border-color: #2f4d3a;
   --ygg-input-border-color: #2f4d3a;
+  --ys-rule: #4f7a5e;
   --ygg-color-primary-50: color-mix(in oklch, #b5e550 8%, white);
   --ygg-color-primary-100: color-mix(in oklch, #b5e550 16%, white);
   --ygg-color-primary-200: color-mix(in oklch, #b5e550 32%, white);
@@ -52,6 +75,7 @@
   --ygg-panel-border-color: #b7cdbf;
   --ygg-card-border-color: #b7cdbf;
   --ygg-input-border-color: #b7cdbf;
+  --ys-rule: #7fa58d;
   --ygg-color-primary-50: color-mix(in oklch, #0b7a3e 8%, white);
   --ygg-color-primary-100: color-mix(in oklch, #0b7a3e 16%, white);
   --ygg-color-primary-200: color-mix(in oklch, #0b7a3e 32%, white);
@@ -85,6 +109,7 @@
   --ygg-panel-border-color: #b7cdbf;
   --ygg-card-border-color: #b7cdbf;
   --ygg-input-border-color: #b7cdbf;
+  --ys-rule: #7fa58d;
   --ygg-color-primary-50: color-mix(in oklch, #0b7a3e 8%, white);
   --ygg-color-primary-100: color-mix(in oklch, #0b7a3e 16%, white);
   --ygg-color-primary-200: color-mix(in oklch, #0b7a3e 32%, white);
