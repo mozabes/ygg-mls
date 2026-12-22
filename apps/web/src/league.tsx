@@ -53,6 +53,7 @@ export const league: UiLeague<Game, Standing, ServiceId> = {
     minSectionWidth: '36rem',
     rank: 'seed',
     teamLabel: 'name',
+    compact: true,
     columns: [
       { label: 'GP', value: (s) => s.gp },
       { label: 'W', value: (s) => s.wins },
