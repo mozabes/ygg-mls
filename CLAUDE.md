@@ -42,8 +42,10 @@ First run: `cp .env.example .env`, `npm install`, `npm run backfill -- <season s
 - **Playoffs** (`/playoffs`): the shared bracket: Round One best of three (the 9th seed's
   wild-card winner sits in 8th's place), single matches after, MLS Cup. Shootout winners come
   from ESPN's `winner` flag (stored as the game's `winner`).
-- **Look:** matchday. Floodlit pitch green, chalk-white type, one lime accent; Big Shoulders
-  Display / Manrope / DM Mono; rounded corners; dark by default, light is a day match.
+- **Look:** matchday: floodlit pitch green, chalk-white type, one lime accent; dark by default, light is a day
+  match. Fonts (Barlow Condensed / Barlow / JetBrains Mono), rounded
+  cards, spacing and layout are the NFL's look, shared from ygg-sports (`ui/content.css`); `styles/theme.css`
+  is colours only.
 - Logos: `apps/web/public/logos/<ABBR>.webp` + `-dark.webp`, 192px, from ESPN's soccer logo CDN.
 
 ## Rules
